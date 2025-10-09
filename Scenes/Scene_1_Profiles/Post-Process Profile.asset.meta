@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d633b44edd7a118428602fa2097534fa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307665
+  packageName: Rocket Smash 3D - Free Game Template
+  packageVersion: 1.1
+  assetPath: Assets/RocketSmash3D/Scenes/Scene_1_Profiles/Post-Process Profile.asset
+  uploadId: 739812

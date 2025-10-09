@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 47fdf4ab39688854aa61dcfdeff2ee76
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307665
+  packageName: Rocket Smash 3D - Free Game Template
+  packageVersion: 1.1
+  assetPath: Assets/RocketSmash3D/Art/Material/mat-textures-1-glow.mat
+  uploadId: 739812

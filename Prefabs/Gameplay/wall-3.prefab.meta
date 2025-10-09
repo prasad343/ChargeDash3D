@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 89b9123007c26284cbbabf8ff6f22442
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307665
+  packageName: Rocket Smash 3D - Free Game Template
+  packageVersion: 1.1
+  assetPath: Assets/RocketSmash3D/Prefabs/Gameplay/wall-3.prefab
+  uploadId: 739812
