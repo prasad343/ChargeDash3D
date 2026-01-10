@@ -16,7 +16,7 @@ namespace RocketSmash
         [Header("Energy Settings")]
         public WallType wallType = WallType.Blue; // set in Inspector
         public int energyPerTarget = 10;          // energy gained/lost per block hit
-        public int maxEnergy = 100;               // cap for battery display
+        public int maxEnergy = 200;               // cap for battery display
 
         void Start()
         {
@@ -98,7 +98,7 @@ namespace RocketSmash
             else
             {
                 // Safe fallback : log if the UI manager isn't in the scene
-                Debug.LogWarning($"BatteryUI.Instance is null. Energy change {change} not applied to UI. Make sure BatteryUI is present in scene.");
+                //Debug.LogWarning($"BatteryUI.Instance is null. Energy change {change} not applied to UI. Make sure BatteryUI is present in scene.");
             }
 
             // Optional: you could also track a game-global energy variable on Player or GameControl if needed.

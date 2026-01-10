@@ -21,6 +21,7 @@ namespace RocketSmash
         public static Player m_Main;
         [HideInInspector]
         public int m_Score = 0;
+        internal int m_CurrentEnergy;
 
         private void Awake()
         {
